@@ -1,0 +1,18 @@
+.Navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    color: white;
+    padding: 15px 40px;
+}
+.logo{
+    color: #efbf04;
+}
+.Nav-links a{
+margin-left: 20px;
+color: black
+}
+.Nav-links a.active{
+color:#efbf04
+}
